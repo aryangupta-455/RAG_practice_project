@@ -1,0 +1,11 @@
+langchain
+langchain-core
+langchain-community
+pandas
+numpy
+pypdf
+pymupdf
+sentence-transformers
+faiss-cpu
+chromadb
+ipykernel
